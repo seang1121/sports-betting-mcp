@@ -8,6 +8,8 @@
 ![License](https://img.shields.io/github/license/seang1121/sports-betting-mcp)
 ![MCP](https://img.shields.io/badge/protocol-MCP-purple)
 ![Sports](https://img.shields.io/badge/sports-NBA%20%7C%20NHL%20%7C%20NCAAB%20%7C%20MLB-orange)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-seang1121-sports-betting-mcp-702207e2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-seang1121-sports-betting-mcp-702207e2)
+
 
 ```
 mcp-name: io.github.seang1121/sports-betting-mcp
